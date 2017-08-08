@@ -7,7 +7,7 @@ TODO: Gif
 Renaming objects only takes a few quick steps:
 
 1. Open the Mulligan Renamer tool
-    - `Window/Red Blue/Mulligan Renamer`
+    - `Window -> Red Blue -> Mulligan Renamer`
 
 2. Select the objects you want to rename
     - Drag them into the preview area or Click the “Add Selected Objects” button
