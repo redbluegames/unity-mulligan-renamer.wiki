@@ -1,1 +1,1 @@
-Welcome to the Mulligan Renamer wiki! Use the sidebar on the right. If you're unfamiliar with the tool, we suggest you start with the Overview.
+Welcome to the Mulligan Renamer wiki! Use the sidebar on the right to navigate. If you're unfamiliar with the tool, we suggest you start with the Overview.
