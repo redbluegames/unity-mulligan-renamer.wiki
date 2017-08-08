@@ -2,6 +2,8 @@ TODO: Gif
 
 **Mulligan Renamer** is a tool that allows you to quickly rename Unity Assets and GameObjects. With the tool you can use any number of rename operations to add, delete, replace, and modify substrings. Mulligan Renamer is designed to make it as easy as possible to enforce naming conventions and iterate on names, which is essential in maintaining a clean project.
 
+
+## Getting Started ##
 Renaming objects only takes a few quick steps:
 
 1. Open the Mulligan Renamer tool
