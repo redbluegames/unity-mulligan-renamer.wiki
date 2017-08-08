@@ -8,6 +8,6 @@
 1. Download the package from the Releases page
 1. Open Unity and navigate to the custom package importer:
     
-    `Assets->Import Package->Custom Package...`
+    `Assets -> Import Package -> Custom Package...`
 1. Select the downloaded package
 1. Import the package with all items checked
