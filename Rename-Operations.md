@@ -31,7 +31,7 @@ Original Name: Hero_Idle
 Prefix: Char_  
 Result: Char_Hero_Idle  
 
-### Enumeration ###
+### Enumerate ###
 Adds incrementing numbers to the end of each name
 
 **Example: Add _00 to the end of a series of Game Objects with the same name (Blocker).**
