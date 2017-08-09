@@ -1,4 +1,4 @@
-## Replace String ##
+## Replace Operations ##
 ### Replace String (Standard Mode) ###
 Searches the names for a specified string and replaces it with another specified string (or removes it if no replacement string is specified)
 
@@ -20,6 +20,15 @@ Original Names: Char_Hero_Idle, Char_Goblin_Idle
 Search Regex: _([a-zA-Z])[a-zA-Z]*_  
 Replacement Regex: _$1_  
 Result: Char_H_Idle, Char_G_Idle  
+
+### Rename ###
+Deletes the name entirely and replaces it with a new one
+
+**Example: Change all names to "Wall"**
+
+Original Name: GameObject (124)  
+New Name: Wall  
+Result: Wall  
 
 ## Add Operations ##
 ### Add Prefix or Suffix ###
@@ -58,11 +67,6 @@ Removes specific characters, such as numbers or symbols, from each name
 Original Name: Blocker (1)  
 Preset: Symbols  
 Result: Blocker 1  
-
-### Delete Name ###
-Deletes the name entirely
-
-Example:
 
 ## Modification Operations ##
 ### Change Case ###
