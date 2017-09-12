@@ -1,5 +1,7 @@
 ## Replace Operations ##
 ### Replace String (Standard Mode) ###
+![ReplaceStringOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-replacestring.png)
+
 Searches the names for a specified string and replaces it with another specified string (or removes it if no replacement string is specified)
 
 **Example: Replace “Hero” with “Maria”**
@@ -22,6 +24,8 @@ Replacement Regex: _$1_
 Result: Char_H_Idle, Char_G_Idle  
 
 ### Rename ###
+![RenameOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-rename.png)
+
 Deletes the name entirely and replaces it with a new one
 
 **Example: Change all names to "Wall"**
@@ -32,6 +36,8 @@ Result: Wall
 
 ## Add Operations ##
 ### Add Prefix or Suffix ###
+![AddPrefixOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-addprefix.png)
+
 Adds a prefix and / or suffix to each name
 
 **Example: Add “Char_” prefix**
@@ -41,6 +47,8 @@ Prefix: Char_
 Result: Char_Hero_Idle  
 
 ### Enumerate ###
+![Enumerate](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-enumerate.png)
+
 Adds incrementing numbers to the end of each name
 
 **Example: Add _00 to the end of a series of Game Objects with the same name (Blocker).**
@@ -51,6 +59,8 @@ Result: Blocker_00, Blocker_01, Blocker_02
 
 ## Delete Operations ##
 ### Trim Characters ###
+![TrimOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-trim.png)
+
 Removes characters from the front and / or back of each name
 
 **Example: Trim off the last 3 characters of Blocker (1)**
@@ -60,6 +70,8 @@ Delete from Back: 3
 Result: Blocker  
 
 ### Remove Characters ###
+![RemoveCharactersOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-removechars.png)
+
 Removes specific characters, such as numbers or symbols, from each name
 
 **Example: Remove parentheses from Blocker (1)**
@@ -70,6 +82,8 @@ Result: Blocker 1
 
 ## Modification Operations ##
 ### Change Case ###
+![ChangeCaseOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-changecase.png)
+
 Changes the case of all characters in each name
 
 **Example: Lowercase the characters in Char_Hero_Idle**
