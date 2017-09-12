@@ -19,5 +19,3 @@ You can rename objects in only a few quick steps:
     - You can also reorder the operations if the order is relevant to the rename
     - Click Rename
     - Preview the name changes and when you’re satisfied, click the Rename button
-
-TODO: Window breakdown
