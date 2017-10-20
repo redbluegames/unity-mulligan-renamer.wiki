@@ -3,7 +3,7 @@
 * [Rename Operations](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations)
   * Replace Operations
     * [Replace String](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#replace-string)
-    * [Rename](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations/_edit#rename)
+    * [Rename](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#rename)
   * Add Operations
     * [Add Prefix or Suffix](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#add-prefix-or-suffix)
     * [Enumerate](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#enumeration)
