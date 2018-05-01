@@ -14,7 +14,7 @@ Result: Char_Maria_Idle
 ### Replace String (Regex Mode) ###
 Searches for a specified regular expression pattern and replaces it with another regular expression pattern
 
-Note: Regular Expressions are an advanced feature that provide a ton of power if you know how to use them. You can implement just about every rename operation that Mulligan Renamer provides as a regular expression. For more information on Regular Expressions, check out RegExr.
+Note: Regular Expressions are an advanced feature that provide a ton of power if you know how to use them. You can implement just about every rename operation that Mulligan Renamer provides as a regular expression. For more information on Regular Expressions, check out [RegExr](https://regexr.com/).
 
 **Example: Replace all character names with only their first character**
 
