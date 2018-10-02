@@ -35,7 +35,7 @@ New Name: Wall
 Result: Wall  
 
 ## Add Operations ##
-### Add Prefix or Suffix ###
+### Prefix or Suffix ###
 ![AddPrefixOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-addprefix.png)
 
 Adds a prefix and / or suffix to each name
@@ -68,7 +68,7 @@ Original Names: Blocker_, Blocker_, Blocker_
 Format: Uppercase Alphabet
 Result: Blocker_A, Blocker_B, Blocker_C  
 
-### Add String Sequence ###
+### String Sequence ###
 ![Add String Sequence](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-addstringsequence.png)
 
 Adds a repeating sequence of strings to the end of each name. The sequence should be comma separated. If all strings are assigned, it will loop back through the sequence.
@@ -76,7 +76,7 @@ Adds a repeating sequence of strings to the end of each name. The sequence shoul
 **Example: Add Up, Down, Left, Right to the end of four animations named Hero_Idle_.**
 
 Original Names: HeroIdle_, HeroIdle_, HeroIdle_  
-Strings Sequence: "Up,Down,Left,Right"
+String Sequence: "Up,Down,Left,Right"
 Result: HeroIdle_Up, HeroIdle_Down, HeroIdle_Left, HeroIdle_Right  
 
 ## Delete Operations ##
