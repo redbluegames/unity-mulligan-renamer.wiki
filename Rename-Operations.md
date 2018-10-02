@@ -46,8 +46,8 @@ Original Name: Hero_Idle
 Prefix: Char_  
 Result: Char_Hero_Idle  
 
-### Enumerate ###
-![Enumerate](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-enumerate.png)
+### Count (Enumerate before v1.5.0) ###
+![Count](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-enumerate.png)
 
 Adds incrementing numbers to the end of each name
 
