@@ -49,7 +49,7 @@ Result: Char_Hero_Idle
 ### Count (labeled as Enumerate before v1.5.0) ###
 ![Count](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-enumerate.png)
 
-Adds incrementing numbers to the end of each name
+Adds incrementing numbers to the end or beginning of each name
 
 **Example: Add _00 to the end of a series of Game Objects with the same name (Blocker).**
 
@@ -60,7 +60,7 @@ Result: Blocker_00, Blocker_01, Blocker_02
 ### Count by Letter ###
 ![Count by Letter](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-countbyletter.png)
 
-Adds incrementing letters to the end of each name.
+Adds incrementing letters to the end or beginning of each name.
 
 **Example: Add A, B, C, etc to the end of a series of Game Objects with the same name (Blocker_)**
 
