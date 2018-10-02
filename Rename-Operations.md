@@ -64,9 +64,20 @@ Adds incrementing letters to the end of each name.
 
 **Example: Add A, B, C, etc to the end of a series of Game Objects with the same name (Blocker_)**
 
-Original Names: Blocker, Blocker, Blocker  
+Original Names: Blocker_, Blocker_, Blocker_  
 Format: Uppercase Alphabet
 Result: Blocker_A, Blocker_B, Blocker_C  
+
+### Add String Sequence ###
+![Add String Sequence](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-addstringsequence.png)
+
+Adds a repeating sequence of strings to the end of each name. The sequence should be comma separated. If all strings are assigned, it will loop back through the sequence.
+
+**Example: Add Up, Down, Left, Right to the end of four animations named Hero_Idle_.**
+
+Original Names: HeroIdle_, HeroIdle_, HeroIdle_  
+Strings Sequence: "Up,Down,Left,Right"
+Result: HeroIdle_Up, HeroIdle_Down, HeroIdle_Left, HeroIdle_Right  
 
 ## Delete Operations ##
 ### Trim Characters ###
