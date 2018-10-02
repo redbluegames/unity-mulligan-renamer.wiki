@@ -5,8 +5,10 @@
     * [Replace String](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#replace-string)
     * [Rename](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#rename)
   * Add Operations
-    * [Add Prefix or Suffix](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#add-prefix-or-suffix)
-    * [Enumerate](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#enumeration)
+    * [Prefix or Suffix](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#add-prefix-or-suffix)
+    * [Count](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#enumeration)
+    * [Count by Letter](https://github.com/redbluegames/unity-mulligan-renamer/wiki/Rename-Operations#count-by-letter)
+    * [String Sequence](https://github.com/redbluegames/unity-mulligan-renamer/wiki/Rename-Operations#add-string-sequence)
   * Delete Operations
     * [Trim](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#trim-characters)
     * [Remove Characters](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#remove-characters)
