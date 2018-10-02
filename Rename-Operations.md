@@ -57,6 +57,17 @@ Original Names: Blocker, Blocker, Blocker
 Enumerate Style: _00, _01, etc  
 Result: Blocker_00, Blocker_01, Blocker_02  
 
+### Count by Letter ###
+![Count by Letter](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-countbyletter.png)
+
+Adds incrementing letters to the end of each name.
+
+**Example: Add A, B, C, etc to the end of a series of Game Objects with the same name (Blocker_)**
+
+Original Names: Blocker, Blocker, Blocker  
+Format: Uppercase Alphabet
+Result: Blocker_A, Blocker_B, Blocker_C  
+
 ## Delete Operations ##
 ### Trim Characters ###
 ![TrimOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-trim.png)
