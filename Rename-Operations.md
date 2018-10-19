@@ -47,7 +47,7 @@ Prefix: Char_
 Result: Char_Hero_Idle  
 
 ### Count (labeled as Enumerate before v1.5.0) ###
-![Count](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-enumerate.png)
+![Count](https://github.com/redbluegames/unity-mulligan-renamer/blob/master/ReadMeImages/mulligan-op-enumerate.png)
 
 Adds incrementing numbers to the end or beginning of each name
 
@@ -58,7 +58,7 @@ Enumerate Style: _00, _01, etc
 Result: Blocker_00, Blocker_01, Blocker_02  
 
 ### Count by Letter ###
-![Count by Letter](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-countbyletter.png)
+![Count by Letter](https://github.com/redbluegames/unity-mulligan-renamer/blob/master/ReadMeImages/mulligan-op-countbyletter.png)
 
 Adds incrementing letters to the end or beginning of each name.
 
@@ -69,7 +69,7 @@ Format: Uppercase Alphabet
 Result: Blocker_A, Blocker_B, Blocker_C  
 
 ### String Sequence ###
-![Add String Sequence](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-addstringsequence.png)
+![Add String Sequence](https://github.com/redbluegames/unity-mulligan-renamer/blob/master/ReadMeImages/mullgan-op-addstringsequence.png)
 
 Adds a repeating sequence of strings to the end of each name. The sequence should be comma separated. If all strings are assigned, it will loop back through the sequence.
 
