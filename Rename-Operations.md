@@ -124,5 +124,5 @@ Capitalizes the first character of every word, as designated by the specified de
 
 Original Name: swamp_character_prefabs
 Use Pascal Casing: Unchecked  
-Delimiters: " -_" (Default)
+Delimiters: " -_"  
 Result: swamp_Character_Prefabs  
