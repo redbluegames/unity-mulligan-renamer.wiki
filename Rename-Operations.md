@@ -103,13 +103,26 @@ Preset: Symbols
 Result: Blocker 1  
 
 ## Modification Operations ##
-### Change Case ###
+### To Upper or Lowercase ###
 ![ChangeCaseOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-changecase.png)
 
-Changes the case of all characters in each name
+Changes the case of all characters in each name. Flag "Only First Character" to only change the first character in the string.
 
 **Example: Lowercase the characters in Char_Hero_Idle**
 
 Original Name: Char_Hero_Idle  
 To Upper: Unchecked  
+Only First Character: Unchecked
 Result: char_hero_idle  
+
+### To Camel Case ###
+![CamelCasePOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-camelcase.png)
+
+Capitalizes the first character of every word, as designated by the specified delimiter characters.
+
+**Example: CamelCase folder names that were named in all lowercase with underscores**
+
+Original Name: swamp_character_prefabs
+Use Pascal Casing: Unchecked  
+Delimiters: " -_" (Default)
+Result: swamp_Character_Prefabs  
