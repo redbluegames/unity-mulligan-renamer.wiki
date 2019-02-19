@@ -13,5 +13,6 @@
     * [Trim](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#trim-characters)
     * [Remove Characters](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#remove-characters)
   * Modification Operations
-    * [Change Case](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#change-case)
+    * [To Upper or Lowercase](https://github.com/redbluegames/unity-bulk-rename/wiki/Rename-Operations#to-upper-or-lowercase)
+    * [To Camel Case](https://github.com/redbluegames/unity-mulligan-renamer/wiki/Rename-Operations#to-camel-case)
 * [FAQ](https://github.com/redbluegames/unity-bulk-rename/wiki/FAQ)
