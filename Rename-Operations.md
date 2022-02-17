@@ -1,6 +1,6 @@
 ## Replace Operations ##
 ### Replace String (Standard Mode) ###
-![ReplaceStringOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-replacestring.png)
+![ReplaceStringOp](https://github.com/redbluegames/unity-bulk-rename/blob/main/ReadMeImages/mulligan-op-replacestring.png)
 
 Searches the names for a specified string and replaces it with another specified string (or removes it if no replacement string is specified)
 
@@ -24,7 +24,7 @@ Replacement Regex: _$1_
 Result: Char_H_Idle, Char_G_Idle  
 
 ### Rename ###
-![RenameOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-rename.png)
+![RenameOp](https://github.com/redbluegames/unity-bulk-rename/blob/main/ReadMeImages/mulligan-op-rename.png)
 
 Deletes the name entirely and replaces it with a new one
 
@@ -36,7 +36,7 @@ Result: Wall
 
 ## Add Operations ##
 ### Prefix or Suffix ###
-![AddPrefixOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-addprefix.png)
+![AddPrefixOp](https://github.com/redbluegames/unity-bulk-rename/blob/main/ReadMeImages/mulligan-op-addprefix.png)
 
 Adds a prefix and / or suffix to each name
 
@@ -47,7 +47,7 @@ Prefix: Char_
 Result: Char_Hero_Idle  
 
 ### Count (labeled as Enumerate before v1.5.0) ###
-![Count](https://github.com/redbluegames/unity-mulligan-renamer/blob/master/ReadMeImages/mulligan-op-enumerate.png)
+![Count](https://github.com/redbluegames/unity-mulligan-renamer/blob/main/ReadMeImages/mulligan-op-enumerate.png)
 
 Adds incrementing numbers to the end or beginning of each name
 
@@ -58,7 +58,7 @@ Enumerate Style: _00, _01, etc
 Result: Blocker_00, Blocker_01, Blocker_02  
 
 ### Count by Letter ###
-![Count by Letter](https://github.com/redbluegames/unity-mulligan-renamer/blob/master/ReadMeImages/mulligan-op-countbyletter.png)
+![Count by Letter](https://github.com/redbluegames/unity-mulligan-renamer/blob/main/ReadMeImages/mulligan-op-countbyletter.png)
 
 Adds incrementing letters to the end or beginning of each name.
 
@@ -69,7 +69,7 @@ Format: Uppercase Alphabet
 Result: Blocker_A, Blocker_B, Blocker_C  
 
 ### String Sequence ###
-![Add String Sequence](https://github.com/redbluegames/unity-mulligan-renamer/blob/master/ReadMeImages/mullgan-op-addstringsequence.png)
+![Add String Sequence](https://github.com/redbluegames/unity-mulligan-renamer/blob/main/ReadMeImages/mullgan-op-addstringsequence.png)
 
 Adds a repeating sequence of strings to the end of each name. The sequence should be comma separated. If all strings are assigned, it will loop back through the sequence.
 
@@ -81,7 +81,7 @@ Result: HeroIdle_Up, HeroIdle_Down, HeroIdle_Left, HeroIdle_Right
 
 ## Delete Operations ##
 ### Trim Characters ###
-![TrimOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-trim.png)
+![TrimOp](https://github.com/redbluegames/unity-bulk-rename/blob/main/ReadMeImages/mulligan-op-trim.png)
 
 Removes characters from the front and / or back of each name
 
@@ -92,7 +92,7 @@ Delete from Back: 3
 Result: Blocker  
 
 ### Remove Characters ###
-![RemoveCharactersOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-removechars.png)
+![RemoveCharactersOp](https://github.com/redbluegames/unity-bulk-rename/blob/main/ReadMeImages/mulligan-op-removechars.png)
 
 Removes specific characters, such as numbers or symbols, from each name
 
@@ -104,7 +104,7 @@ Result: Blocker 1
 
 ## Modification Operations ##
 ### To Upper or Lowercase ###
-![ChangeCaseOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-changecase.png)
+![ChangeCaseOp](https://github.com/redbluegames/unity-bulk-rename/blob/main/ReadMeImages/mulligan-op-changecase.png)
 
 Changes the case of all characters in each name. Flag "Only First Character" to only change the first character in the string.
 
@@ -116,7 +116,7 @@ Only First Character: Unchecked
 Result: char_hero_idle  
 
 ### To Camel Case ###
-![CamelCasePOp](https://github.com/redbluegames/unity-bulk-rename/blob/master/ReadMeImages/mulligan-op-camelcase.png)
+![CamelCasePOp](https://github.com/redbluegames/unity-bulk-rename/blob/main/ReadMeImages/mulligan-op-camelcase.png)
 
 Capitalizes the first character of every word, as designated by the specified delimiter characters.
 
